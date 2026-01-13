@@ -1,0 +1,13 @@
+# 在 play 函式內
+current_min = min_val
+current_max = max_val
+
+# ... 在比較之後 ...
+if guess < target:
+    print("太小了！")
+    current_min = max(current_min, guess + 1)
+elif guess > target:
+    print("太大了！")
+    current_max = min(current_max, guess - 1)
+
+print(f"提示：答案在 {current_min} 到 {current_max} 之間")
